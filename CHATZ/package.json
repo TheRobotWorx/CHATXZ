@@ -1,0 +1,39 @@
+{
+  "name": "chatz",
+  "version": "1.0.0",
+  "description": "CHATZ - The Better Discord Alternative. A modern social media platform built with vanilla HTML, CSS, and JavaScript.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build needed - this is a pure frontend app'",
+    "serve": "npx http-server"
+  },
+  "keywords": [
+    "chat",
+    "social-media",
+    "discord-alternative",
+    "messaging",
+    "real-time",
+    "vanilla-js"
+  ],
+  "author": "CHATZ Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/CHATZ.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/CHATZ/issues"
+  },
+  "homepage": "https://github.com/yourusername/CHATZ#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "optionalDependencies": {
+    "serve": "^14.1.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
